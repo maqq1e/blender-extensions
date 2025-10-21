@@ -1,0 +1,22 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "custom_script_manager",
+      "name": "Custom Script Manager",
+      "tagline": "This is another extension",
+      "version": "1.4.0",
+      "type": "add-on",
+      "maintainer": "https://github.com/maqq1e",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "website": "https://github.com/maqq1e/CustomScriptManager",
+      "tags": ["Pipeline", "System", "Development"],
+      "archive_url": "https://github.com/maqq1e/CustomScriptManager/releases/download/v1.4.0/CustomScriptManager-release-blender4_2.zip"
+    }
+  ]
+}
