@@ -16,7 +16,8 @@
       "blender_version_min": "4.2.0",
       "website": "https://github.com/maqq1e/CustomScriptManager",
       "tags": ["Pipeline", "System", "Development"],
-      "archive_url": ".extensions/test.zip"
+      "archive_url": ".extensions/test.zip",
+      "archive_size": 120930,
     }
   ]
 }
